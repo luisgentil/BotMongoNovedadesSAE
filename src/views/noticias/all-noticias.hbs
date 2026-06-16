@@ -1,0 +1,22 @@
+<div class="row">
+  {{#each noticias}}
+  <div class="">
+    <div class="">
+      <div class="">
+        <p>{{ tipo }} ## {{ fecha }} </p> 
+        <h5 class="card-title d-flex justify-content-between align-items-center">
+          {{ title }}
+        </h5>
+        <p><a href="{{ description }}" target="_blank" >Leer más</a></p>
+      </div>
+    </div>
+  </div>
+  {{else}}
+  <div class=" mx-auto">
+    <div class="">
+      <h1>¿Noticias?</h1>
+      <p class="lead">Aún no hay noticias disponibles.</p>
+    </div>
+  </div>
+  {{/each}}
+</div>
